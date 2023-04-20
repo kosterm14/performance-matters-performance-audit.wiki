@@ -1,8 +1,9 @@
-* Introductie
-* Website keuze
-* Metrics
-* Aanbevelingen
-* Diagnostische gegevens
+* [Introductie](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#introductie)
+* [Website keuze](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#website-keuze)
+* [Metrics](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#metrics)
+* [Aanbevelingen](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#aanbevelingen)
+* [Diagnostische gegevens](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#diagnostische-gegevens)
+* [Hoe kan ik dit verbeteren](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Audit#hoe-kan-ik-dit-verbeteren)
 
 ## Introductie
 We kregen de opdracht een Performance Audit te doen op een bestaande website. Ik gebruikte hierbij [PageSpeed Insights](https://pagespeed.web.dev/) om de audit (test/beoordeling) te doen en documenteerde zowel de bevindingen als potentiële verbeterpunten.
