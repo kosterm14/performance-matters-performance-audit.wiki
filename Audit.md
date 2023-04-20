@@ -121,6 +121,7 @@ Ook de diagnostische gegevens waren over het algemeen gelijk tussen de twee form
 ## Hoe kan ik dit verbeteren
 
 - Aanbevelingen:
+
 Het grootste gedeelte van mijn aanbevelingen gaan over mijn afbeeldingen. Ik kan 128.10s besparen als ik ervoor zorg dat mijn afbeeldingen in het juiste formaat geleverd worden. Ook kan ik 43.05s besparen door gebruik te maken van .webp/.avif in plaats van .png/.jpeg
 
 ![image](https://user-images.githubusercontent.com/61830362/233498477-06434614-1c87-4d96-9eab-02a56495c194.png)
@@ -128,6 +129,7 @@ Het grootste gedeelte van mijn aanbevelingen gaan over mijn afbeeldingen. Ik kan
 ![image](https://user-images.githubusercontent.com/61830362/233498512-93de59e4-10b8-41b8-b82f-3460f3044b1a.png)
 
 - Diagnostische gegevens:
+
 Omdat ik op mijn website voornamelijk gebruik maak van weblettertypen moet ik ervoor zorgen dat tekst zichtbaar blijft tijdens het laden van deze fonts. Dit kan ik doen door de css-functie `font-display` te gebruiken. Ook moet ik ervoor zorgen dat mijn afbeeldingen een standaard `width` en `height` hebben.
 
 ![image](https://user-images.githubusercontent.com/61830362/233498602-c2fbe8b0-7f6d-4c36-9837-330f40b575bc.png)
@@ -135,11 +137,13 @@ Omdat ik op mijn website voornamelijk gebruik maak van weblettertypen moet ik er
 ![image](https://user-images.githubusercontent.com/61830362/233498646-55e5302d-2a5d-47d8-a92d-9508220c677a.png)
 
 - Praktische tips:
+
 Ik kan mijn score van een 92 naar een 100 brengen door de error in mijn javascript op te lossen.
 
 ![image](https://user-images.githubusercontent.com/61830362/233499136-7055c21e-85c1-4dcb-9570-fff3168cf835.png)
 
 - SEO:
+
 Ik mis een metabeschrijving en kan door dit toe te voegen ook mijn SEO naar 100 brengen.
 
 ![image](https://user-images.githubusercontent.com/61830362/233499209-52447e9c-c64f-4a10-ac50-1ca30952dbec.png)
