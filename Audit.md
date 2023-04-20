@@ -1,3 +1,9 @@
+* Introductie
+* Website keuze
+* Metrics
+* Aanbevelingen
+* Diagnostische gegevens
+
 ## Introductie
 We kregen de opdracht een Performance Audit te doen op een bestaande website. Ik gebruikte hierbij [PageSpeed Insights](https://pagespeed.web.dev/) om de audit (test/beoordeling) te doen en documenteerde zowel de bevindingen als potentiële verbeterpunten.
 
@@ -68,7 +74,7 @@ De desktop testresultaten zijn [hier](https://pagespeed.web.dev/analysis/https-v
 
 ![image](https://user-images.githubusercontent.com/61830362/233495191-0d22f957-442a-4f91-a61b-1b1bedb80b2e.png)
 
-## Opportunities
+## Aanbevelingen
 De aanbevelingen die ik kreeg waren over het algemeen hetzelfde voor beide formaten. De twee grootste, en eigenlijk ook de enige twee die een beetje een impact maakte op de laadtijden, waren voor allebei:
 
 1. Geef afbeeldingen het juiste formaat
@@ -82,7 +88,7 @@ De aanbevelingen die ik kreeg waren over het algemeen hetzelfde voor beide forma
 
 ![image](https://user-images.githubusercontent.com/61830362/233496048-6f605bbc-30b2-4bcd-92e8-5b750ba4d112.png)
 
-## Diagnostics
+## Diagnostische gegevens
 Ook de diagnostische gegevens waren over het algemeen gelijk tussen de twee formaten. De vier grootste zijn:
 
 1. Vermijd enorme netwerkpayloads
