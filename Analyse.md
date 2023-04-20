@@ -1,3 +1,7 @@
+* [De opdracht](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Analyse#de-opdracht)
+* [Doel van de opdracht](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Analyse#doel-van-de-opdracht)
+* [Definition of done](https://github.com/kosterm14/performance-matters-performance-audit/wiki/Analyse#definition-of-done)
+
 ## De opdracht
 Doe een Performance Audit op een bestaande website en documenteer je bevindingen.
 
